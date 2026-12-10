@@ -1,0 +1,141 @@
+/* MentorFlow: налаштування Bootstrap під дизайн-специфікацію з ЛР1.
+   Підключається після фреймворка. */
+:root {
+    --bs-body-bg: #FCFCFA;
+    --bs-body-color: #181818;
+    --bs-body-font-family: 'Inter', sans-serif;
+    --bs-body-line-height: 1.6;
+    --bs-heading-color: #181818;
+    --bs-border-color: #E5E5E2;
+    --bs-border-radius: 16px;
+    --bs-primary: #C5410D;
+    --bs-primary-rgb: 197, 65, 13;
+    --bs-secondary-rgb: 113, 113, 122;
+    --bs-dark-rgb: 24, 24, 24;
+    --bs-link-color-rgb: 197, 65, 13;
+    --bs-link-hover-color-rgb: 163, 52, 9;
+    --font-title: 'Space Grotesk', sans-serif;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-title);
+    line-height: 1.1;
+}
+
+@media (min-width: 1400px) {
+    .container { max-width: 1280px; }
+}
+
+/* Навігація */
+.navbar {
+    --bs-navbar-color: #181818;
+    --bs-navbar-hover-color: #C5410D;
+    --bs-navbar-active-color: #C5410D;
+    --bs-navbar-brand-hover-color: #C5410D;
+}
+
+.navbar-brand {
+    font-family: var(--font-title);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.nav-link { font-weight: 500; }
+
+/* Кнопки */
+.btn-primary {
+    --bs-btn-bg: #C5410D;
+    --bs-btn-border-color: #C5410D;
+    --bs-btn-hover-bg: #A33409;
+    --bs-btn-hover-border-color: #A33409;
+    --bs-btn-active-bg: #A33409;
+    --bs-btn-active-border-color: #A33409;
+    --bs-btn-disabled-bg: #E5E5E2;
+    --bs-btn-disabled-border-color: #E5E5E2;
+    --bs-btn-disabled-color: #71717A;
+    transition: background-color .25s ease-out, transform .25s ease-out;
+}
+
+.btn-primary:hover { transform: translateY(-3px); }
+.btn-primary:active { transform: scale(.98); }
+
+a:focus-visible,
+.btn:focus-visible,
+.form-control:focus,
+.form-select:focus {
+    outline: 2px solid #181818;
+    outline-offset: 4px;
+    box-shadow: none;
+}
+
+.site-footer a:focus-visible { outline-color: #fff; }
+
+/* Банер */
+.hero-eyebrow { letter-spacing: .16em; }
+
+.hero-title {
+    max-width: 1000px;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -.04em;
+}
+
+.hero-text { max-width: 640px; }
+
+.hero-eyebrow, .hero-title, .hero-text {
+    animation: fade-up .6s ease-out both;
+}
+
+.hero-title { animation-delay: .12s; }
+.hero-text { animation-delay: .24s; }
+.hero .btn { animation: fade-up .6s ease-out .36s backwards; }
+
+@keyframes fade-up {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Каталог, таблиця, форма */
+.container, .row.g-4 {
+    --bs-gutter-x: 2rem;
+    --bs-gutter-y: 2rem;
+}
+
+.card {
+    --bs-card-bg: #fff;
+    transition: transform .25s ease-out;
+}
+
+.card:hover { transform: translateY(-3px); }
+
+.table {
+    --bs-table-bg: #fff;
+    --bs-table-border-color: #E5E5E2;
+}
+
+.table-light {
+    --bs-table-bg: #FBEDE7;
+    --bs-table-color: #181818;
+    --bs-table-border-color: #E5E5E2;
+}
+
+.form-control, .form-select { background-color: #fff; }
+
+/* Планшет і монітор */
+@media (min-width: 768px) {
+    .hero { padding-block: 16px; }
+    .hero-title { font-size: 3rem; }
+}
+
+@media (min-width: 1200px) {
+    .hero { padding-block: 48px; }
+    .hero-title { font-size: 4.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+    .card:hover, .btn-primary:hover, .btn-primary:active { transform: none; }
+}
