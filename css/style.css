@@ -114,7 +114,15 @@ a:focus-visible,
     to { opacity: 1; transform: translateY(0); }
 }
 
-.mentor-panel { background: #fbedE7; }
+.mentor-panel { background: #FBEDE7; }
+
+.review-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.review-card figcaption { color: #A33409; }
 
 /* Каталог, таблиця, форма */
 .container, .row.g-4 {
