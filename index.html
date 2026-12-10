@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a class="visually-hidden-focusable skip-link" href="#main">До основного вмісту</a>
 
     <header class="site-header">
         <nav class="navbar navbar-expand-md bg-white border-bottom" aria-label="Головна навігація">
@@ -18,21 +19,23 @@
                 <button class="navbar-toggler" type="button"
                         data-bs-toggle="collapse" data-bs-target="#menu"
                         aria-controls="menu" aria-expanded="false"
-                        aria-label="Відкрити меню">
+                        aria-label="Меню навігації">
                     <span class="navbar-toggler-icon"></span>
                 </button>
                 <div class="collapse navbar-collapse" id="menu">
-                    <ul class="navbar-nav ms-auto">
+                    <ul class="navbar-nav ms-auto align-items-md-center pb-3 pb-md-0">
                         <li class="nav-item"><a class="nav-link" href="#catalog">Каталог</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#delivery">Доставка</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#order">Замовлення</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#mentors">Ментори</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#reviews">Відгуки</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacts">Контакти</a></li>
+                        <li class="nav-item"><a class="btn btn-outline-primary rounded-pill px-3 ms-md-3" href="#order">До заявки</a></li>
                     </ul>
                 </div>
             </div>
         </nav>
     </header>
 
-    <main class="container">
+    <main class="container" id="main" tabindex="-1">
         <!-- Головний банер -->
         <section id="hero" class="hero">
             <div class="py-5 text-start">
@@ -106,6 +109,26 @@
                             </a>
                         </div>
                     </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="mentors" class="py-4">
+            <div class="mentor-panel border rounded-4 p-4 p-lg-5">
+                <h2 class="mb-4">Ментори</h2>
+                <div class="row gx-4 gy-3">
+                    <div class="col-12 col-md-4">
+                        <h3 class="h5">Frontend-ментор</h3>
+                        <p class="mb-0">Розбере макет, підкаже, як організувати компоненти та дасть зворотний зв’язок щодо коду.</p>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <h3 class="h5">Backend-ментор</h3>
+                        <p class="mb-0">Допоможе спроєктувати API, побудувати запити до бази даних і підготуватися до співбесіди.</p>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <h3 class="h5">QA-ментор</h3>
+                        <p class="mb-0">Покаже, як скласти тест-кейси, описати дефекти та розпочати автоматизацію.</p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -201,7 +224,7 @@
         </section>
     </main>
 
-    <footer class="site-footer bg-dark text-white py-4 mt-4">
+    <footer id="contacts" class="site-footer bg-dark text-white py-4 mt-4">
         <div class="container">
             <div class="row g-4">
                 <div class="col-12 col-md-4">
@@ -214,7 +237,7 @@
                     <a class="d-block text-white" href="#delivery">Отримання матеріалів</a>
                 </div>
                 <div class="col-12 col-md-4">
-                    <p class="fw-semibold mb-2">Зворотний зв'язок</p>
+                    <h2 class="h6 fw-semibold mb-2 text-white">Контакти</h2>
                     <a class="d-block text-white" href="#order">Форма замовлення ментора</a>
                 </div>
             </div>

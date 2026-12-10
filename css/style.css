@@ -42,6 +42,25 @@ h1, h2, h3, h4 {
 
 .nav-link { font-weight: 500; }
 
+.skip-link:focus {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1031;
+    padding: .5rem 1rem;
+    border-radius: .5rem;
+    background: #fff;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #A33409;
+    --bs-btn-border-color: #C5410D;
+    --bs-btn-hover-bg: #A33409;
+    --bs-btn-hover-border-color: #A33409;
+    --bs-btn-active-bg: #A33409;
+    --bs-btn-active-border-color: #A33409;
+}
+
 /* Кнопки */
 .btn-primary {
     --bs-btn-bg: #C5410D;
@@ -94,6 +113,8 @@ a:focus-visible,
     from { opacity: 0; transform: translateY(24px); }
     to { opacity: 1; transform: translateY(0); }
 }
+
+.mentor-panel { background: #fbedE7; }
 
 /* Каталог, таблиця, форма */
 .container, .row.g-4 {
