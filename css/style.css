@@ -101,11 +101,10 @@ a:focus-visible,
 
 .hero-text { max-width: 640px; }
 
-.hero-eyebrow, .hero-title, .hero-text {
+.hero-eyebrow, .hero-text {
     animation: fade-up .6s ease-out both;
 }
 
-.hero-title { animation-delay: .12s; }
 .hero-text { animation-delay: .24s; }
 .hero .btn { animation: fade-up .6s ease-out .36s backwards; }
 
