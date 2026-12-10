@@ -14,7 +14,7 @@
     --bs-dark-rgb: 24, 24, 24;
     --bs-link-color-rgb: 197, 65, 13;
     --bs-link-hover-color-rgb: 163, 52, 9;
-    --font-title: 'Space Grotesk', sans-serif;
+    --font-title: 'Space Grotesk', 'Inter', sans-serif;
 }
 
 h1, h2, h3, h4 {
