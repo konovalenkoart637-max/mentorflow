@@ -1,3 +1,4 @@
+/* Стилі компонентів MentorFlow. */
 h1, h2, h3, h4 {
     font-family: var(--font-title);
     line-height: 1.1;
@@ -22,6 +23,25 @@ h1, h2, h3, h4 {
 }
 
 .nav-link { font-weight: 500; }
+
+.skip-link:focus {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1031;
+    padding: .5rem 1rem;
+    border-radius: .5rem;
+    background: #fff;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #A33409;
+    --bs-btn-border-color: #C5410D;
+    --bs-btn-hover-bg: #A33409;
+    --bs-btn-hover-border-color: #A33409;
+    --bs-btn-active-bg: #A33409;
+    --bs-btn-active-border-color: #A33409;
+}
 
 /* Кнопки */
 .btn-primary {
@@ -63,11 +83,10 @@ a:focus-visible,
 
 .hero-text { max-width: 640px; }
 
-.hero-eyebrow, .hero-title, .hero-text {
+.hero-eyebrow, .hero-text {
     animation: fade-up .6s ease-out both;
 }
 
-.hero-title { animation-delay: .12s; }
 .hero-text { animation-delay: .24s; }
 .hero .btn { animation: fade-up .6s ease-out .36s backwards; }
 
@@ -75,6 +94,16 @@ a:focus-visible,
     from { opacity: 0; transform: translateY(24px); }
     to { opacity: 1; transform: translateY(0); }
 }
+
+.mentor-panel { background: #FBEDE7; }
+
+.review-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.review-card figcaption { color: #A33409; }
 
 /* Каталог, таблиця, форма */
 .container, .row.g-4 {
@@ -119,67 +148,4 @@ a:focus-visible,
         transition: none !important;
     }
     .card:hover, .btn-primary:hover, .btn-primary:active { transform: none; }
-}
-
-/* Елементи, додані для каталогу React у лабораторній роботі №7. */
-.cart-count {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 7px 13px;
-    color: #A33409;
-    background: #FBEDE7;
-    border: 1px solid #F1D1C3;
-    border-radius: 999px;
-    white-space: nowrap;
-}
-
-.catalog-tools {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px 24px;
-}
-
-.catalog-tools .search {
-    width: min(100%, 420px);
-}
-
-.found {
-    color: #71717A;
-}
-
-.catalog-empty {
-    padding: 24px;
-    background: #fff;
-    border: 1px solid #E5E5E2;
-    border-radius: 16px;
-}
-
-.form-note {
-    color: #71717A;
-    font-size: .875rem;
-}
-
-@media (max-width: 767.98px) {
-    .catalog-tools {
-        align-items: stretch;
-        flex-direction: column;
-        gap: 8px;
-    }
-}
-
-.mentor-panel { background: #FBEDE7; }
-
-.review-card { display: flex; flex-direction: column; justify-content: space-between; }
-.review-card figcaption { color: #A33409; }
-
-.skip-link:focus {
-    position: fixed;
-    top: 1rem;
-    left: 1rem;
-    z-index: 1031;
-    padding: .5rem 1rem;
-    border-radius: .5rem;
-    background: #fff;
 }

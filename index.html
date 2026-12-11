@@ -7,7 +7,7 @@
     <meta name="description" content="MentorFlow допомагає обрати напрям IT-менторства: Frontend, Backend або QA. Перегляньте формати консультацій та перевірте заявку.">
     <meta name="google-site-verification" content="4BFOrpyQLA-HkOi2gyB5rQ4WTpZm-LrrbRYLChB8Jbc">
     <link rel="canonical" href="https://konovalenkoart637-max.github.io/mentorflow/">
-    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="uk_UA">
     <meta property="og:site_name" content="MentorFlow">
@@ -18,14 +18,279 @@
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Головний банер сайту MentorFlow">
-    <link rel="preload" href="/css/fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/css/fonts.css">
-    <link rel="stylesheet" href="/css/bootstrap.min.css">
-    <link rel="stylesheet" href="/css/variables.css">
+    <link rel="preload" href="css/fonts/inter-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div id="root"></div>
-    <script src="/js/bootstrap.bundle.min.js" defer></script>
-    <script type="module" src="./src/main.jsx"></script>
+    <a class="visually-hidden-focusable skip-link" href="#main">До основного вмісту</a>
+
+    <header class="site-header">
+        <nav class="navbar navbar-expand-md bg-white border-bottom" aria-label="Головна навігація">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">MentorFlow</a>
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#menu"
+                        aria-controls="menu" aria-expanded="false"
+                        aria-label="Меню навігації">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto align-items-md-center pb-3 pb-md-0">
+                        <li class="nav-item"><a class="nav-link" href="#catalog">Каталог</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#mentors">Ментори</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#reviews">Відгуки</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacts">Контакти</a></li>
+                        <li class="nav-item"><a class="btn btn-outline-primary rounded-pill px-3 ms-md-3" href="#order">До заявки</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container" id="main" tabindex="-1">
+        <!-- Головний банер -->
+        <section id="hero" class="hero">
+            <div class="py-5 text-start">
+                <p class="hero-eyebrow text-primary text-uppercase small fw-semibold mb-3">IT-менторство</p>
+                <h1 class="hero-title mb-4">Знайди ментора для зростання в IT</h1>
+                <p class="hero-text text-secondary mb-4">
+                    MentorFlow допомагає студентам і початківцям отримати
+                    практичний супровід, кар'єрні поради та індивідуальне навчання.
+                </p>
+                <a class="btn btn-primary btn-lg rounded-pill px-4" href="#catalog">Обрати ментора</a>
+            </div>
+        </section>
+
+        <!-- Каталог напрямків -->
+        <section id="catalog" class="py-3">
+            <h2 class="mb-3">Каталог напрямів IT-менторства</h2>
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <img src="img/frontend.jpg" class="card-img-top img-fluid"
+                             alt="Ілюстрація напряму Frontend-розробки"
+                             width="400" height="250" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h4">Frontend-розробка</h3>
+                            <p class="card-text text-secondary">
+                                Вивчення HTML, CSS, JavaScript та сучасних фреймворків
+                                React і Vue. Допомога з практичними проєктами.
+                            </p>
+                            <p class="fw-semibold text-primary mt-auto mb-3">Вартість: 800 грн / год</p>
+                            <a class="btn btn-primary rounded-pill px-4" href="#order" data-direction="frontend">
+                                Обрати напрям
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <img src="img/backend.jpg" class="card-img-top img-fluid"
+                             alt="Ілюстрація напряму Backend-розробки"
+                             width="400" height="250" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h4">Backend-розробка</h3>
+                            <p class="card-text text-secondary">
+                                Робота з базами даних, серверною логікою на Node.js
+                                або Python. Підготовка до технічних співбесід.
+                            </p>
+                            <p class="fw-semibold text-primary mt-auto mb-3">Вартість: 900 грн / год</p>
+                            <a class="btn btn-primary rounded-pill px-4" href="#order" data-direction="backend">
+                                Обрати напрям
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="card h-100">
+                        <img src="img/qa.jpg" class="card-img-top img-fluid"
+                             alt="Ілюстрація напряму QA-тестування"
+                             width="400" height="250" loading="lazy">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="card-title h4">QA-тестування</h3>
+                            <p class="card-text text-secondary">
+                                Основи ручного тестування, написання тест-кейсів
+                                та баг-репортів, знайомство з автоматизацією.
+                            </p>
+                            <p class="fw-semibold text-primary mt-auto mb-3">Вартість: 600 грн / год</p>
+                            <a class="btn btn-primary rounded-pill px-4" href="#order" data-direction="qa">
+                                Обрати напрям
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="mentors" class="py-4">
+            <div class="mentor-panel border rounded-4 p-4 p-lg-5">
+                <h2 class="mb-4">Ментори</h2>
+                <div class="row gx-4 gy-3">
+                    <div class="col-12 col-md-4">
+                        <h3 class="h5">Frontend-ментор</h3>
+                        <p class="mb-0">Розбере макет, підкаже, як організувати компоненти та дасть зворотний зв’язок щодо коду.</p>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <h3 class="h5">Backend-ментор</h3>
+                        <p class="mb-0">Допоможе спроєктувати API, побудувати запити до бази даних і підготуватися до співбесіди.</p>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <h3 class="h5">QA-ментор</h3>
+                        <p class="mb-0">Покаже, як скласти тест-кейси, описати дефекти та розпочати автоматизацію.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="py-4">
+            <h2 class="mb-2">Відгуки</h2>
+            <p class="text-secondary mb-4">Приклади відгуків для демонстрації розділу.</p>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <figure class="review-card h-100 m-0 border rounded-4 p-4 bg-white">
+                        <blockquote class="mb-3"><p class="mb-0">«Після розбору макета я самостійно зверстав адаптивну сторінку для портфоліо».</p></blockquote>
+                        <figcaption class="small fw-semibold">Frontend</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <figure class="review-card h-100 m-0 border rounded-4 p-4 bg-white">
+                        <blockquote class="mb-3"><p class="mb-0">«На консультації я зрозумів, як спроєктувати API і перевірити його запитами».</p></blockquote>
+                        <figcaption class="small fw-semibold">Backend</figcaption>
+                    </figure>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <figure class="review-card h-100 m-0 border rounded-4 p-4 bg-white">
+                        <blockquote class="mb-3"><p class="mb-0">«Тепер я можу написати тест-кейс і правильно описати знайдений дефект».</p></blockquote>
+                        <figcaption class="small fw-semibold">QA</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Таблиця умов доставки -->
+        <section id="delivery" class="py-3">
+            <h2 class="mb-3">Умови доставки навчальних матеріалів</h2>
+            <p>
+                Після консультації користувач може отримати додаткові
+                навчальні матеріали в електронному або друкованому форматі.
+            </p>
+
+            <div class="table-responsive">
+                <table class="table table-bordered caption-top align-top">
+                    <caption>Способи та умови доставки матеріалів</caption>
+                    <thead class="table-light">
+                        <tr>
+                            <th scope="col">Спосіб доставки</th>
+                            <th scope="col">Термін</th>
+                            <th scope="col">Вартість</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Електронна пошта</td>
+                            <td>Після консультації</td>
+                            <td>Безкоштовно</td>
+                        </tr>
+                        <tr>
+                            <td>Нова пошта</td>
+                            <td>За умовами перевізника</td>
+                            <td>За тарифами перевізника</td>
+                        </tr>
+                        <tr>
+                            <td>Укрпошта</td>
+                            <td>За умовами перевізника</td>
+                            <td>За тарифами перевізника</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Форма замовлення -->
+        <section id="order" class="py-3">
+            <h2 class="mb-3">Замовлення ментора</h2>
+
+            <div class="row">
+                <div class="col-12 col-xl-6">
+                    <form id="order-form" method="post" aria-describedby="order-note">
+                        <p id="order-note" class="text-secondary">Навчальна форма. Для перевірки використовуйте тестові дані.</p>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Ваше ім'я</label>
+                            <input type="text" class="form-control" id="name" name="name"
+                                   placeholder="Олександр" autocomplete="name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Телефон</label>
+                            <input type="tel" class="form-control" id="phone" name="phone"
+                                   placeholder="+380XXXXXXXXX" autocomplete="tel" inputmode="tel" title="Від 7 до 15 цифр" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="direction" class="form-label">Напрямок навчання</label>
+                            <select class="form-select" id="direction" name="direction">
+                                <option value="frontend">Frontend-розробка</option>
+                                <option value="backend">Backend-розробка</option>
+                                <option value="qa">QA-тестування</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="delivery-method" class="form-label">
+                                Спосіб отримання матеріалів
+                            </label>
+                            <select class="form-select" id="delivery-method" name="delivery_method">
+                                <option value="email">Електронна пошта</option>
+                                <option value="nova-poshta">Нова пошта</option>
+                                <option value="ukrposhta">Укрпошта</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="comment" class="form-label">Коментар</label>
+                            <textarea class="form-control" id="comment" name="comment" rows="4"
+                                      placeholder="Ваші побажання або поточний рівень знань" maxlength="600"></textarea>
+                        </div>
+
+                        <button class="btn btn-primary btn-lg rounded-pill px-4" type="submit" disabled>Перевірити заявку</button>
+                        <p class="mt-3 mb-0 fw-semibold" id="order-result" role="status"></p>
+                        <noscript><p>Для перевірки заявки увімкніть JavaScript.</p></noscript>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacts" class="site-footer bg-dark text-white py-4 mt-4">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <p class="fw-semibold mb-2">MentorFlow, 2026</p>
+                    <p class="mb-0">Навчальний проєкт про IT-менторство</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <p class="fw-semibold mb-2">Навігація</p>
+                    <a class="d-block text-white" href="#catalog">Каталог напрямків</a>
+                    <a class="d-block text-white" href="#delivery">Отримання матеріалів</a>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h2 class="h6 fw-semibold mb-2 text-white">Контакти</h2>
+                    <a class="d-block text-white mb-2" href="#order">Демонстраційна форма заявки</a>
+                    <button type="button" class="btn btn-sm btn-outline-light" id="share-site" hidden>Поділитися сайтом</button>
+                    <p class="small mt-2 mb-0" id="share-result" role="status"></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- скрипти перед закриттям body -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>
