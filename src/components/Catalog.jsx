@@ -35,7 +35,7 @@ export default function Catalog({ onBuy }) {
                 <div className="row g-4">
                     {found.map((item) => (
                         <div className="col-12 col-md-6 col-lg-4" key={item.id}>
-                            <Card {...item} onBuy={onBuy} />
+                            <Card {...item} onBuy={() => onBuy(item)} />
                         </div>
                     ))}
                 </div>

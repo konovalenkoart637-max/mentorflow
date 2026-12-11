@@ -1,20 +1,58 @@
 import { useState } from "react";
 import Header from "./components/Header.jsx";
 import Catalog from "./components/Catalog.jsx";
+import Mentoring from "./components/Mentoring.jsx";
+import { products } from "./data/products.js";
 
 export default function App() {
     const [count, setCount] = useState(0);
 
-    function addToCart() {
+    const [direction, setDirection] = useState(String(products[0].id));
+    const [orderResult, setOrderResult] = useState("");
+    const [shareResult, setShareResult] = useState("");
+
+    function addToCart(product) {
         setCount((currentCount) => currentCount + 1);
+        setDirection(String(product.id));
+        setOrderResult("");
+    }
+
+    function checkOrder(event) {
+        event.preventDefault();
+        const phone = event.currentTarget.elements.phone;
+        const digits = phone.value.trim().replace(/[\s().-]/g, "");
+
+        if (!/^\+?[0-9]{7,15}$/.test(digits)) {
+            phone.setCustomValidity("Введіть номер із 7–15 цифр.");
+            phone.reportValidity();
+            return;
+        }
+
+        const product = products.find((item) => String(item.id) === direction);
+        setOrderResult('Заявка на напрям «' + product.title + '» пройшла перевірку.');
+    }
+
+    async function shareSite() {
+        const url = new URL(".", window.location.href).href;
+        try {
+            if (navigator.share) {
+                await navigator.share({ title: document.title, url });
+            } else {
+                await navigator.clipboard.writeText(url);
+                setShareResult("Посилання скопійовано.");
+            }
+        } catch (error) {
+            if (error.name !== "AbortError") setShareResult("Скопіюйте адресу з рядка браузера.");
+        }
     }
 
     return (
         <>
             <div id="top"></div>
+            <a className="visually-hidden-focusable skip-link" href="#main">До основного вмісту</a>
             <Header count={count} />
 
-            <main className="container">
+            <main className="container" id="main" tabIndex={-1}>
                 <section id="hero" className="hero" aria-labelledby="hero-title">
                     <div className="py-5">
                         <p
@@ -41,6 +79,8 @@ export default function App() {
                 </section>
 
                 <Catalog onBuy={addToCart} />
+
+                <Mentoring />
 
                 <section
                     id="delivery"
@@ -90,7 +130,8 @@ export default function App() {
                     <h2 id="order-title" className="mb-3">Замовлення ментора</h2>
                     <div className="row">
                         <div className="col-12 col-xl-6">
-                            <form onSubmit={(event) => event.preventDefault()}>
+                            <form method="post" onSubmit={checkOrder} onInput={() => setOrderResult("")}>
+                                <p className="form-note">Навчальна форма для перевірки тестової заявки.</p>
                                 <div className="mb-3">
                                     <label htmlFor="name" className="form-label">
                                         Ваше ім'я
@@ -115,6 +156,8 @@ export default function App() {
                                         id="phone"
                                         name="phone"
                                         placeholder="+380XXXXXXXXX"
+                                        autoComplete="tel"
+                                        onChange={(event) => event.target.setCustomValidity("")}
                                         required
                                     />
                                 </div>
@@ -127,17 +170,12 @@ export default function App() {
                                         className="form-select"
                                         id="direction"
                                         name="direction"
+                                        value={direction}
+                                        onChange={(event) => setDirection(event.target.value)}
                                     >
-                                        <option value="frontend">
-                                            Frontend-розробка
-                                        </option>
-                                        <option value="backend">
-                                            Backend-розробка
-                                        </option>
-                                        <option value="qa">QA-тестування</option>
-                                        <option value="python">Python-розробка</option>
-                                        <option value="devops">DevOps</option>
-                                        <option value="ui-ux">UI/UX-дизайн</option>
+                                        {products.map((item) => (
+                                            <option value={item.id} key={item.id}>{item.title}</option>
+                                        ))}
                                     </select>
                                 </div>
 
@@ -176,19 +214,16 @@ export default function App() {
                                     className="btn btn-primary btn-lg rounded-pill px-4"
                                     type="submit"
                                 >
-                                    Оформити замовлення
+                                    Перевірити заявку
                                 </button>
-                                <p className="form-note mt-2 mb-0">
-                                    Демонстраційна форма: надсилання даних на сервер
-                                    не налаштовано.
-                                </p>
+                                <p className="mt-2 mb-0 fw-semibold" id="order-result" role="status">{orderResult}</p>
                             </form>
                         </div>
                     </div>
                 </section>
             </main>
 
-            <footer className="site-footer bg-dark text-white py-4 mt-4">
+            <footer id="contacts" className="site-footer bg-dark text-white py-4 mt-4">
                 <div className="container">
                     <div className="row g-4">
                         <div className="col-12 col-md-4">
@@ -205,10 +240,14 @@ export default function App() {
                             </a>
                         </div>
                         <div className="col-12 col-md-4">
-                            <p className="fw-semibold mb-2">Зворотний зв'язок</p>
+                            <h2 className="h6 fw-semibold mb-2">Контакти</h2>
                             <a className="d-block text-white" href="#order">
                                 Форма замовлення ментора
                             </a>
+                            <button className="btn btn-sm btn-outline-light mt-2" type="button" onClick={shareSite}>
+                                Поділитися сайтом
+                            </button>
+                            <p className="small mt-2 mb-0" role="status">{shareResult}</p>
                         </div>
                     </div>
                 </div>

@@ -2,7 +2,7 @@ export default function Header({ count }) {
     return (
         <header className="site-header">
             <nav
-                className="navbar navbar-expand-md bg-white border-bottom"
+                className="navbar navbar-expand-lg bg-white border-bottom"
                 aria-label="Головна навігація"
             >
                 <div className="container">
@@ -26,7 +26,13 @@ export default function Header({ count }) {
                                 <a className="nav-link" href="#catalog">Каталог</a>
                             </li>
                             <li className="nav-item">
-                                <a className="nav-link" href="#delivery">Доставка</a>
+                                <a className="nav-link" href="#mentors">Ментори</a>
+                            </li>
+                            <li className="nav-item">
+                                <a className="nav-link" href="#reviews">Відгуки</a>
+                            </li>
+                            <li className="nav-item">
+                                <a className="nav-link" href="#contacts">Контакти</a>
                             </li>
                             <li className="nav-item">
                                 <a className="nav-link" href="#order">Замовлення</a>

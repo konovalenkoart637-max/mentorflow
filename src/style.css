@@ -168,3 +168,18 @@ a:focus-visible,
         gap: 8px;
     }
 }
+
+.mentor-panel { background: #FBEDE7; }
+
+.review-card { display: flex; flex-direction: column; justify-content: space-between; }
+.review-card figcaption { color: #A33409; }
+
+.skip-link:focus {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1031;
+    padding: .5rem 1rem;
+    border-radius: .5rem;
+    background: #fff;
+}
