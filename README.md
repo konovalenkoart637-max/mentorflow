@@ -14,7 +14,7 @@
 mentorflow/
 ├── index.html
 ├── src/
-│   ├── App.jsx
+│   ├── app.jsx
 │   ├── components/
 │   ├── data/products.js
 │   ├── main.jsx
@@ -24,9 +24,9 @@ mentorflow/
 │   ├── css/
 │   ├── img/
 │   ├── js/
-│   ├── favicon.ico
-│   ├── robots.txt
-│   └── sitemap.xml
+│   └── favicon.ico
+├── robots.txt
+├── sitemap.xml
 ├── scripts/prerender.mjs
 ├── .github/workflows/pages.yml
 ├── package.json
@@ -36,7 +36,7 @@ mentorflow/
 └── README.md
 ```
 
-Кореневий `index.html` містить метадані та точку входу. `App.jsx` об’єднує розділи сторінки, а дані шести напрямів зберігаються в `src/data/products.js`.
+Кореневий `index.html` містить метадані та точку входу. `app.jsx` об’єднує розділи сторінки, а дані шести напрямів зберігаються в `src/data/products.js`. Під час збірки кореневі `sitemap.xml` і `robots.txt` копіюються в `dist`.
 
 ## Запуск
 

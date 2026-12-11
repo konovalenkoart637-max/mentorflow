@@ -1,4 +1,4 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { copyFile, readFile, writeFile } from "node:fs/promises";
 import { render } from "../.prerender/entry-server.js";
 
 const file = new URL("../dist/index.html", import.meta.url);
@@ -10,3 +10,7 @@ if (!template.includes(placeholder)) {
 }
 
 await writeFile(file, template.replace(placeholder, () => '<div id="root">' + render() + "</div>"));
+
+await Promise.all(["sitemap.xml", "robots.txt"].map((name) =>
+    copyFile(new URL(`../${name}`, import.meta.url), new URL(`../dist/${name}`, import.meta.url))
+));

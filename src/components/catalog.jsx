@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Card from "./Card.jsx";
+import Card from "./card.jsx";
 import { products } from "../data/products.js";
 
 export default function Catalog({ onBuy }) {

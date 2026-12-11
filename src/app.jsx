@@ -1,7 +1,7 @@
 import { useState } from "react";
-import Header from "./components/Header.jsx";
-import Catalog from "./components/Catalog.jsx";
-import Mentoring from "./components/Mentoring.jsx";
+import Header from "./components/header.jsx";
+import Catalog from "./components/catalog.jsx";
+import Mentoring from "./components/mentoring.jsx";
 import { products } from "./data/products.js";
 
 export default function App() {
