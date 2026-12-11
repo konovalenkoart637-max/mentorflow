@@ -1,22 +1,4 @@
-/* MentorFlow: налаштування Bootstrap під дизайн-специфікацію з ЛР1.
-   Підключається після фреймворка. */
-:root {
-    --bs-body-bg: #FCFCFA;
-    --bs-body-color: #181818;
-    --bs-body-font-family: 'Inter', sans-serif;
-    --bs-body-line-height: 1.6;
-    --bs-heading-color: #181818;
-    --bs-border-color: #E5E5E2;
-    --bs-border-radius: 16px;
-    --bs-primary: #C5410D;
-    --bs-primary-rgb: 197, 65, 13;
-    --bs-secondary-rgb: 113, 113, 122;
-    --bs-dark-rgb: 24, 24, 24;
-    --bs-link-color-rgb: 197, 65, 13;
-    --bs-link-hover-color-rgb: 163, 52, 9;
-    --font-title: 'Space Grotesk', 'Inter', sans-serif;
-}
-
+/* Стилі компонентів MentorFlow. */
 h1, h2, h3, h4 {
     font-family: var(--font-title);
     line-height: 1.1;

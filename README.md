@@ -14,19 +14,36 @@
 
 ```text
 mentorflow/
-├── index.html       # головна сторінка
-├── favicon.png
-├── css/             # Bootstrap, шрифти та власні стилі
-├── fonts/           # локальні файли WOFF2
-├── images/          # зображення каталогу та прев’ю для поширення
-├── js/              # Bootstrap і поведінка форми та кнопки поширення
-├── licenses/        # ліцензії Bootstrap і шрифтів
+├── index.html
+├── css/
+│   ├── variables.css
+│   ├── style.css
+│   ├── bootstrap.min.css
+│   ├── bootstrap-license.txt
+│   ├── fonts.css
+│   └── fonts/
+│       ├── inter-cyrillic-wght-normal.woff2
+│       ├── inter-latin-wght-normal.woff2
+│       ├── inter-license.txt
+│       ├── space-grotesk-latin-wght-normal.woff2
+│       └── space-grotesk-license.txt
+├── js/
+│   ├── main.js
+│   └── bootstrap.bundle.min.js
+├── img/
+│   ├── frontend.jpg
+│   ├── backend.jpg
+│   ├── qa.jpg
+│   └── social-preview.jpg
+├── favicon.ico
 ├── robots.txt
 ├── sitemap.xml
+├── README.md
 ├── .gitignore
-├── .nojekyll
-└── README.md
+└── .nojekyll
 ```
+
+Розділи з каркаса ЛР1 розміщено в `index.html`. У `css/variables.css` зібрано змінні оформлення, у `css/style.css` — власні стилі, у `js/main.js` — перевірку заявки та поширення сайту.
 
 ## Локальний перегляд
 
