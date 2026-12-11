@@ -12,7 +12,7 @@ export default function Catalog({ onBuy }) {
 
     return (
         <section id="catalog" className="py-3" aria-labelledby="catalog-title">
-            <h2 id="catalog-title" className="mb-3">Наш каталог напрямків</h2>
+            <h2 id="catalog-title" className="mb-3">Напрями IT-менторства</h2>
 
             <div className="catalog-tools mb-3">
                 <label className="visually-hidden" htmlFor="catalog-search">
